@@ -27,6 +27,11 @@ Schema::create('foo_hellos', function (Blueprint $table) {
 ```
 php artisan module:migrate FooHello
 ```
+## create Plugin.php
+
+```
+
+```
 
 ## config form 
 
