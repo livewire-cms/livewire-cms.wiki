@@ -33,6 +33,31 @@ php artisan module:migrate FooHello
 
 ```
 
+## register side menu
+in Plugin.php
+
+
+```
+public function registerSideNavSettings()
+    {
+
+        return [
+           
+            'foohellos' => [
+                'label' => 'FooHello',
+                'description' => '',
+                'category' => 'FooHello',
+                'icon' => 'icon-pencil',
+                'url'         => Backend::url('foohello/foohellos'),
+                'order' => 500,
+                'context'=>['modules.foohello'],
+                'keywords' => 'foohellos',
+                'permissions' => [],
+            ],
+        ];
+    }
+```
+
 ## config form 
 
 in Models/
