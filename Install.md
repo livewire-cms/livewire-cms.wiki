@@ -30,5 +30,6 @@ login database  modify backend_users is_superuser=1 can see more
 
 ## learn more 
 
+has many examples in [https://github.com/livewire-cms/test-module](https://github.com/livewire-cms/test-module)
 
 
