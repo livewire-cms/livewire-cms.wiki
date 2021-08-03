@@ -39,4 +39,6 @@ submit to  https://packagist.org/
 composer require livewire-cms/foo-hello-module:dev-master -vvv
 ```
 
+see [https://github.com/livewire-cms/foo-hello-module](https://github.com/livewire-cms/foo-hello-module)
+
 
