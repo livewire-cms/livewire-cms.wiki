@@ -48,7 +48,8 @@ columns:
         searchable: true
     name:
         label: Name
-
+        searchable: true
+        enableEdit: true
     action:
         label: 操作
         searchable: false
