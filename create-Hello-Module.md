@@ -30,7 +30,7 @@ php artisan module:migrate FooHello
 ## create Plugin.php
 
 ```
-
+php artisan module:make-back-plugin FooHello
 ```
 
 ## register side menu
